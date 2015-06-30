@@ -9,4 +9,4 @@ Configuración Básica para desarrollo
 Otras cosideraciones a tener en cuenta:
 
 + Por defecto se utiliza sqlite como base de datos - no hace falta nada más complicado de momento - y la primera vez que se ejecuta se crearan las tablas y se inicializaran, en concreto se crean 2 entradas en la tabla `auth_groups` para los grupos `users` y `administrators`.
-+ Para comenzar a utilizar la aplicación es necesario crear un usuario, para ello ir a [http://localhost:8000/agis/appadmin/index](http://localhost:8000/agis/appadmin/index) en la administración de web2py - esta es la dirección por defecto - y crear una entrada en la tabla `auth_user`. Para hacer a este usuario administrador del sistema se debe editar en esa misma página la tabla `auth_membership` y asociar al usuario recien creado con el grupo `administrators`
++ Para comenzar a utilizar la aplicación es necesario acceder con el usuario que se crea por defecto: `admin@example.com` con la contraseña `admin`.
