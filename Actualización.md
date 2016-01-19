@@ -28,7 +28,7 @@ En el **Servidor de producción**.
   ```python
   db = DAL(myconf.take('db.uri'), pool_size=myconf.take('db.pool_size', cast=int), check_reserved=['all'], fake_migrate=True)
   ```
-  y probar de nuevo la aplicación hasta que no de errores.
+  y probar de nuevo la aplicación hasta que no de errores. Después de resolver los errores eliminar el cambio realizado a ```models/db.py```.
 
 ### Parte 3. Actualizar
 
