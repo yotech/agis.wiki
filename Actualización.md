@@ -1,18 +1,18 @@
 # Guía para la actualización
 
-## Términos importantes
+### Términos importantes
 
 * **Instancia local** es la instancia local de la aplicación que puede ser ejecutada directamente desde localhost con web2py.
 * **Servidor de producción** instalación de web2py con una copia de la aplicación que esta siendo usada en producción.
 * **init** es el nombre que se le da a la aplicación por defecto en una instalación de web2py, cualquier petición cuya ```URL``` no coincida con ninguna otra aplicación será servida como parte de la aplicación **init** si es que está existe.
 
-## Parte 1. Copia de seguridad
+### Parte 1. Copia de seguridad
 
 1. Desactivar la aplicación **init** en el **Servidor de producción** mediante la administración de web2py.
 2. Después de desactivada _limpiar_ la aplicación y descargarla (_Empaquetar todo_). Llamaremos a esta **aplicación versión original**
 3. Hacer una copia de respaldo de la base de datos. Llamaremos a esta **BD versión original**.
 
-## Parte 2. Preparación de actualización
+### Parte 2. Preparación de actualización
 
 En el **Servidor de producción**.
 
@@ -30,7 +30,7 @@ En el **Servidor de producción**.
   ```
   y probar de nuevo la aplicación hasta que no de errores.
 
-## Parte 3. Actualizar
+### Parte 3. Actualizar
 
 1. Actualizar el repositorio git local con los últimos commits:
   ```
@@ -42,7 +42,7 @@ En el **Servidor de producción**.
 5. En el **Servidor de producción** editar ```incoming``` y restaurar la cadena de conexión a la BD del archivo ```private\appconfig.ini``` a como se encontraba antes del paso 4 (es decir decirle que se conecte a la misma BD que tenia antes de actualizar la aplicación ```incoming```).
 6. Usando el navegador acceder a la aplicación ```incoming``` para que se ejecuten las migraciones y probar que se efectúen en la BD los cambios necesarios (tablas y campos nuevos).
 
-## Parte 4. Activar nueva versión
+### Parte 4. Activar nueva versión
 
 Una vez que se haya probado bien la actualización (```incoming```) y los cambios en la BD:
 
@@ -50,7 +50,7 @@ Una vez que se haya probado bien la actualización (```incoming```) y los cambio
 2. En la administración (web2py) del **Servidor de producción** subir la aplicación ```nueva.w2p``` con el nombre ```init``` y marcar la casilla _sobreescriba la aplicación instalada _
 3. Activar la aplicación init si es necesario.
 
-## Parte 5. Limpiesa.
+### Parte 5. Limpiesa.
 
 * Si se cree necesario se puede eliminar la aplicación ```incoming``` en el **Servidor de producción** ya que solo es usada de forma temporal.
 * Siguiendo estos pasos va a ir quedando en el servidor de BD una copia vieja de la base de datos siempre que se realice la actualización, si es necesarios estas también pueden ser eliminadas.
