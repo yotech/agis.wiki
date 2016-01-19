@@ -48,7 +48,7 @@ Una vez que se haya probado bien la actualización (```incoming```) y los cambio
 
 1. En la administración (web2py) del **Servidor de producción** _Limpiar_ la aplicación ```incoming``` (para no dejar errores, sesiones o archivos de cache) y descargarla (_Empaquetar todo_), guardar como ```nueva.w2p```.
 2. En la administración (web2py) del **Servidor de producción** subir la aplicación ```nueva.w2p``` con el nombre ```init``` y marcar la casilla _sobreescriba la aplicación instalada _
-3. Activar la aplicación init si es necesario.
+3. Activar la aplicación `init` si es necesario.
 
 ### Parte 5. Limpiesa.
 
