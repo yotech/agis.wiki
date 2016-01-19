@@ -36,7 +36,7 @@ En el **Servidor de producción**.
   ```
   $ git pull https://github.com/yotech/agis.git
   ```
-2. Iniciar la **Instancia local** y desde la página de administración de web2py descargar una copia limpia de la aplicación (guardar como ```actualizacion.w2p```).
+2. Iniciar la **Instancia local** y desde la página de administración de web2py (```http://localhost:8000/admin```) descargar una copia limpia de la aplicación (guardar como ```actualizacion.w2p```).
 3. En el **Servidor de producción** editar ```incoming``` y hacer un respaldo de la cadena de conexión a la BD del archivo ```private\appconfig.ini```.
 4. En la página de administración del **Servidor de producción** subir ```actualiacion.w2p``` con el nombre ```incoming``` (igual que la que creamos en la Parte 2) y marcar la casilla _sobreescriba la aplicación instalada _
 5. En el **Servidor de producción** editar ```incoming``` y restaurar la cadena de conexión a la BD del archivo ```private\appconfig.ini``` a como se encontraba antes del paso 4 (es decir decirle que se conecte a la misma BD que tenia antes de actualizar la aplicación ```incoming```).
