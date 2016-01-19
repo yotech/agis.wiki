@@ -16,7 +16,7 @@
 
 En el **Servidor de producción**.
 
-1. Restaurar la copia de respalde de la BD **BD versión original** con un nombre nuevo (por ejemplo ```agis20160120idb``` usando la fecha y la 'i' de incoming) vamos a asumir el nombre ```agisidb``` para este ejemplo.
+1. Restaurar la copia de respaldo de la **BD versión original** con un nombre nuevo (por ejemplo ```agis20160120idb``` usando la fecha y la 'i' de incoming) vamos a asumir el nombre ```agisidb``` para este ejemplo.
 2. En la página de administración de web2py restaurar la copia de la aplicación **aplicación versión original** con un nombre nuevo, para este ejemplo usaremos ```incoming```.
 3. Editar los parámetros de configuración de ```incoming``` en ```private/appconfig.ini``` para que se pueda conectar a la base de datos ```agisidb``` restaurada antes.
 4. Usando el navegador acceder a la aplicación ```incoming```, en caso de que de un error diciendo que ya existen las tablas se debe editar en la aplicación el archivo ```models/db.py``` cambiando la linea:
