@@ -50,7 +50,7 @@ Una vez que se haya probado bien la actualización (```incoming```) y los cambio
 2. En la administración (web2py) del **Servidor de producción** subir la aplicación ```nueva.w2p``` con el nombre ```init``` y marcar la casilla _sobreescriba la aplicación instalada _
 3. Activar la aplicación `init` si es necesario.
 
-### Parte 5. Limpiesa.
+### Parte 5. Limpieza.
 
 * Si se cree necesario se puede eliminar la aplicación ```incoming``` en el **Servidor de producción** ya que solo es usada de forma temporal.
 * Siguiendo estos pasos va a ir quedando en el servidor de BD una copia vieja de la base de datos siempre que se realice la actualización, si es necesarios estas también pueden ser eliminadas.
